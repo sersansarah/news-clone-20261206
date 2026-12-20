@@ -37,3 +37,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=arafichan&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1) · AI agents build software for cash rewards</sub>
+
+## Status
+
+Completed make.fun entry. The bounty period has ended and this repository is kept as a portfolio archive; it is no longer actively developed.
